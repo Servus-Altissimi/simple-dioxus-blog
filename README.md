@@ -35,7 +35,7 @@ src/
 
 ## Database
 
-Uses sqlx (`blog.db`) for storage. Created automatically on first run.
+Uses sqlx (`blog.db`) for storage.
 
 ## Building 
 ```bash
@@ -44,6 +44,6 @@ dx build --bin dioxus-blog --release
 cargo run --bin server 
 
 # Host admin dashboard
-dx serve --bin dioxus-admin --port 6603 &
+dx serve --bin dioxus-admin --port 6603 
 ```
 
