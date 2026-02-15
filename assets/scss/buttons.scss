@@ -1,0 +1,49 @@
+.btn {
+    @include btn-base;
+    background: $color-primary;
+    color: white;
+
+    &:hover:not(:disabled) {
+        background: $color-primary-hover;
+        text-decoration: none;
+    }
+}
+
+.btn-secondary {
+    @include btn-base;
+    background: $color-secondary;
+    color: white;
+
+    &:hover:not(:disabled) {
+        background: $color-secondary-hover;
+        text-decoration: none;
+    }
+}
+
+.btn-danger {
+    @include btn-base;
+    background: $color-error;
+    color: white;
+
+    &:hover:not(:disabled) {
+        background: darken($color-error, 10%);
+        text-decoration: none;
+    }
+}
+
+.btn-outline {
+    @include btn-base;
+    background: transparent;
+    border-color: $color-border;
+    color: $color-text;
+
+    &:hover:not(:disabled) {
+        background: $color-bg;
+        text-decoration: none;
+    }
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: $font-size-sm;
+}

@@ -1,0 +1,22 @@
+[application]
+name = "dioxus-blog"
+default_platform = "web"
+
+[web.app]
+title = "Blog"
+base_path = ""
+
+[web.resource]
+style = ["/assets/css/style.css"]
+
+[web.resource.dev]
+input = ["src/client/main.rs"]
+output = "dist"
+
+[web.resource.build]
+input = ["src/client/main.rs"]
+output = "dist"
+
+[bundle]
+identifier = "com.dioxus.blog"
+publisher = "Dioxus"

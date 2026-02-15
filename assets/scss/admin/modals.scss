@@ -1,0 +1,70 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    @include card;
+    padding: $spacing-2xl;
+    max-width: 500px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+
+    h3 {
+        margin-top: 0;
+        margin-bottom: $spacing-lg;
+        font-size: $font-size-xl;
+        font-weight: 600;
+    }
+
+    label {
+        display: block;
+        margin-bottom: $spacing-sm;
+        font-weight: 500;
+        font-size: $font-size-sm;
+    }
+    
+    input[type="text"],
+    input[type="file"] {
+        @include input;
+    }
+}
+
+.image-upload-section,
+.image-url-section {
+    margin-bottom: $spacing-lg;
+}
+
+.hint {
+    font-size: $font-size-sm;
+    color: $color-text-lighter;
+    margin-top: $spacing-xs;
+}
+
+.modal-actions {
+    display: flex;
+    gap: $spacing-md;
+    justify-content: flex-end;
+    margin-top: $spacing-lg;
+}
+
+.image-preview {
+    margin-top: $spacing-md;
+    max-width: 100%;
+    
+    img {
+        max-width: 100%;
+        height: auto;
+        border-radius: $radius;
+        border: 1px solid $color-border;
+    }
+}

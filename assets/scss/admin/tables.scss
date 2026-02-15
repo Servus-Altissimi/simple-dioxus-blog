@@ -1,0 +1,53 @@
+.admin-table {
+    width: 100%;
+    @include card;
+    overflow: hidden;
+
+    thead {
+        background: $color-bg;
+    }
+
+    th {
+        padding: $spacing-md;
+        text-align: left;
+        font-weight: 600;
+        color: $color-text;
+        font-size: $font-size-sm;
+        border-bottom: 1px solid $color-border;
+    }
+
+    td {
+        padding: $spacing-md;
+        border-bottom: 1px solid $color-border;
+    }
+
+    tr:last-child td {
+        border-bottom: none;
+    }
+
+    tr:hover {
+        background: $color-bg;
+    }
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: $radius;
+    font-size: $font-size-sm;
+    font-weight: 500;
+
+    &.published {
+        background: $color-success-light;
+        color: $color-success;
+    }
+
+    &.draft {
+        background: $color-warning-light;
+        color: $color-warning;
+    }
+}
+
+.actions {
+    display: flex;
+    gap: $spacing-sm;
+}

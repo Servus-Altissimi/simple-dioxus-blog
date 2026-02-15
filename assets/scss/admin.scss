@@ -1,0 +1,17 @@
+@import 'variables';
+@import 'mixins';
+@import 'reset';
+@import 'layout';
+@import 'buttons';
+@import 'admin/base';
+@import 'admin/login';
+@import 'admin/forms';
+@import 'admin/tables';
+@import 'admin/editor';
+@import 'admin/modals';
+
+.empty {
+    text-align: center;
+    padding: $spacing-3xl $spacing-xl;
+    color: $color-text-light;
+}

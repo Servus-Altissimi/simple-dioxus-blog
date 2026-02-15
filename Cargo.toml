@@ -1,0 +1,53 @@
+[package]
+name = "dioxus-blog"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = "0.4"
+dioxus = { version = "0.7", features = ["web", "router"] }
+gloo-net = "0.6"
+wasm-cookies = "0.2"
+web-sys = { version = "0.3", features = [
+    "Window",
+    "Location",
+    "console",
+    "Document",
+    "Element",
+    "HtmlTextAreaElement"
+] }
+dioxus-ssr = "0.7.3"
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+axum = { version = "0.7", features = ["multipart"] }
+tokio = { version = "1", features = ["full"] }
+sqlx = { version = "0.8", features = ["sqlite", "runtime-tokio-native-tls"] }
+tower-http = { version = "0.5", features = ["fs", "cors"] }
+bcrypt = "0.15"
+uuid = { version = "1.0", features = ["v4"] }
+
+[build-dependencies]
+grass = "0.13"
+
+[[bin]]
+name = "server"
+path = "src/server/main.rs"
+
+[[bin]]
+name = "dioxus-blog"
+path = "src/client/main.rs"
+
+[[bin]]
+name = "dioxus-admin"
+path = "src/admin/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+

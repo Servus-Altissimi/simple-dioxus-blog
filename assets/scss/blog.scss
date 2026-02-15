@@ -1,0 +1,154 @@
+.post-card {
+    @include card;
+    padding: $spacing-xl;
+    margin-bottom: $spacing-xl;
+
+    h2 {
+        font-size: $font-size-2xl;
+        margin-bottom: $spacing-md;
+        color: $color-text;
+        font-weight: 600;
+    }
+    
+    a {
+        color: $color-primary;
+        
+        &:hover h2 {
+            color: $color-primary-hover;
+        }
+    }
+}
+
+.meta {
+    color: $color-text-light;
+    font-size: $font-size-sm;
+    margin-bottom: $spacing-md;
+}
+
+.excerpt {
+    color: $color-text;
+    margin-bottom: $spacing-lg;
+    line-height: 1.7;
+    display: -webkit-box;
+    -webkit-line-clamp: 3; // hack
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.post-full {
+    @include card;
+    padding: $spacing-3xl;
+    margin-bottom: $spacing-xl;
+
+    h1 {
+        font-size: $font-size-3xl;
+        margin-bottom: $spacing-md;
+        color: $color-text;
+        font-weight: 700;
+    }
+}
+
+
+.post-content {
+    margin-top: $spacing-xl;
+    line-height: 1.8;
+    color: $color-text;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: break-word;
+
+    h2 {
+        font-size: $font-size-2xl;
+        margin-top: $spacing-2xl;
+        margin-bottom: $spacing-lg;
+        font-weight: 600;
+    }
+
+    h3 {
+        font-size: $font-size-xl;
+        margin-top: $spacing-xl;
+        margin-bottom: $spacing-md;
+        font-weight: 600;
+    }
+
+    p {
+        margin-bottom: $spacing-lg;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    ul, ol {
+        margin: $spacing-lg 0;
+        padding-left: $spacing-2xl;
+    }
+
+    li {
+        margin-bottom: $spacing-sm;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    a {
+        color: $color-primary;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+        
+        &:hover {
+            color: $color-primary-hover;
+        }
+    }
+
+    code {
+        background: $color-bg;
+        padding: 2px 6px;
+        border-radius: $radius;
+        font-family: $font-mono;
+        font-size: 0.9em;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    blockquote {
+        border-left: 3px solid $color-primary;
+        padding-left: $spacing-lg;
+        margin: $spacing-xl 0;
+        color: $color-text-light;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        border-radius: $radius;
+        margin: $spacing-xl 0;
+        display: block;
+    }
+}
+
+
+.back {
+    display: inline-block;
+    margin-top: $spacing-xl;
+    color: $color-primary;
+    font-weight: 500;
+}
+
+.empty, .error, .loading {
+    text-align: center;
+    padding: $spacing-3xl $spacing-xl;
+    font-size: $font-size-lg;
+}
+
+.empty {
+    color: $color-text-light;
+}
+
+.error {
+    color: $color-error;
+}
+
+.loading {
+    color: $color-text-light;
+}

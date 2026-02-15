@@ -1,0 +1,31 @@
+.admin-container {
+    min-height: 100vh;
+    background: $color-bg;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $spacing-xl 0;
+    border-bottom: 1px solid $color-border;
+    margin-bottom: $spacing-2xl;
+
+    h1 {
+        font-size: $font-size-2xl;
+        color: $color-text;
+        font-weight: 600;
+    }
+}
+
+.admin-actions {
+    display: flex;
+    gap: $spacing-md;
+}
+
+.admin-title {
+    font-size: $font-size-3xl;
+    margin-bottom: $spacing-2xl;
+    color: $color-text;
+    font-weight: 600;
+}

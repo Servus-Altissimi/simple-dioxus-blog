@@ -1,0 +1,73 @@
+.editor-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-sm;
+    padding: $spacing-md;
+    background: $color-bg;
+    border: 1px solid $color-border;
+    border-bottom: none;
+    border-radius: $radius $radius 0 0;
+    margin-bottom: 0;
+}
+
+.toolbar-group {
+    display: flex;
+    gap: $spacing-xs;
+    padding-right: $spacing-md;
+    border-right: 1px solid $color-border;
+
+    &:last-child {
+        border-right: none;
+    }
+}
+
+.toolbar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-xs;
+    padding: $spacing-sm $spacing-md;
+    background: white;
+    border: 1px solid $color-border;
+    border-radius: $radius;
+    cursor: pointer;
+    color: $color-text;
+    transition: all 0.15s;
+    font-size: $font-size-sm;
+
+    &:hover {
+        background: $color-bg;
+        border-color: $color-primary;
+        color: $color-primary;
+    }
+
+    svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+.toolbar-btn-primary {
+    background: $color-primary;
+    color: white;
+    border-color: $color-primary;
+
+    &:hover {
+        background: $color-primary-hover;
+        border-color: $color-primary-hover;
+        color: white;
+    }
+}
+
+.editor-hints {
+    padding: $spacing-sm $spacing-md;
+    background: $color-bg;
+    border: 1px solid $color-border;
+    border-top: none;
+    font-size: $font-size-sm;
+    color: $color-text-light;
+    
+    p {
+        margin: 0;
+    }
+}
