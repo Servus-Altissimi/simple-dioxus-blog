@@ -1,5 +1,7 @@
 # Dioxus Blog
 
+## THIS IS NOT PRODUCTION READY, THIS CODE IS MEANT TO BE USED AS AN TEMPLATE! SECURITY IS MINIMAL!
+
 A very simple, full-stack blog template built with Rust and Dioxus (and love). Features server-side rendering, an admin dashboard, and sql-storage.
 
 ## Features
