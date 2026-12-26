@@ -31,7 +31,7 @@ pub async fn run_admin_server(pool: Arc<SqlitePool>) {
         .with_state(pool)
         .fallback_service(ServeDir::new("admin-dist"));
 
-    let listener = tokio::net::TcpListener::bind("0.0.0.0:6602")
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:6602")
         .await
         .unwrap();
     
