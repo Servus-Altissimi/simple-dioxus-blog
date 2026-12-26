@@ -10,7 +10,7 @@ use sqlx::{SqlitePool, sqlite::SqlitePoolOptions};
 pub async fn init_db() -> Result<SqlitePool, BlogError> {
     let pool = SqlitePoolOptions::new()
         .max_connections(5)
-        .connect("sqlite:blog.db")
+        .connect("sqlite:blog.db?mode=rwc")
         .await?;
 
     create_tables(&pool).await?;
