@@ -10,6 +10,7 @@ use crate::db;
 
 
 use dioxus_blog::components::{HomePage, PostPage, NotFoundPage, ErrorPage};
+use dioxus_blog::html_escape;
 
 // Wrap Dioxus SSR output in HTML
 fn wrap_html(body: String, title: &str) -> String {
@@ -27,7 +28,7 @@ fn wrap_html(body: String, title: &str) -> String {
     <script type="module" src="/assets/dioxus/dioxus-blog.js"></script>
 </body>
 </html>"#,
-        title, body
+        html_escape(title), body
     )
 }
 
@@ -74,5 +75,17 @@ pub async fn ssr_post(
             });
             (StatusCode::INTERNAL_SERVER_ERROR, Html(wrap_html(body, "Error - Simple Blog"))).into_response()
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn escapes_title() {
+        let page = wrap_html(String::new(), "</title><script>alert(1)</script>");
+        assert!(!page.contains("<script>alert"));
+        assert!(page.contains("&lt;script&gt;"));
     }
 }
