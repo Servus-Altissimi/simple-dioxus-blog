@@ -2,6 +2,9 @@
 name = "dioxus-blog"
 version = "0.1.0"
 edition = "2024"
+description = "Blog template with server-side rendering and an admin dashboard, in Dioxus"
+license = "MIT"
+repository = "https://github.com/Servus-Altissimi/simple-dioxus-blog"
 
 [lib]
 path = "src/lib.rs"
